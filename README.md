@@ -91,5 +91,5 @@ MIT. Each rules file is independent, copy one into your project without inheriti
 ## Related
 
 - [agent-skills-working-set](https://github.com/0xelitesystem/agent-skills-working-set), task-specific skills for Claude
-- [prompt-templates](https://github.com/0xelitesystem/prompt-templates), production prompts for Claude API
+- [failure-mode-prompts](https://github.com/0xelitesystem/failure-mode-prompts), production prompts for Claude API
 - [mcp-server-minimal-templates](https://github.com/0xelitesystem/mcp-server-minimal-templates), MCP server starter templates
